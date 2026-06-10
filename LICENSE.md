@@ -1,4 +1,4 @@
-# 
+# Código aberto Omni Flash plugins. Com IA explicável e testes automatizados — otimizado para máximo desempenho e eficiência.
 
 
 
